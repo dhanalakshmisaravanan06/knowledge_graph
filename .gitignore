@@ -1,0 +1,9 @@
+/venv
+/__pycache__/
+*.pyc
+/.env
+/env
+/scrape_data/
+/scraper.log
+/book_urls.json
+/book_details.json
